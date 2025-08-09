@@ -1,0 +1,17 @@
+**/*.jpg
+**/*.png
+**/*.xdv
+**/*.snm
+**/*.aux
+**/*.fls
+**/*.log
+**/*.out
+**/*.tex
+**/*.sty
+**/*.fdb_latexmk
+**/*.md
+**/*.vrn
+**/*.gz
+**/*.nav
+**/*.toc
+**/*.vrb
